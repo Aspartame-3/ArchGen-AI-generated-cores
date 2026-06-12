@@ -1,0 +1,14 @@
+dv/out/
+dump.vcd
+ucli.key
+*.log
+csrc/
+simv
+simv.daidir/
+CLAUDE.md
+*.vdb/
+urgReport/
+coverage/
+.fsm.sch.verilog.xml
+.claude
+__pycache__/
